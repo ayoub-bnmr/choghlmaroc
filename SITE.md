@@ -44,8 +44,8 @@ Network status: Adsterra (removed, its creatives could not be filtered), Hilltop
 
 ## Unfinished, and what to do next
 
-- Arabic covers seven of eighteen pages. Still French only: `preparer-concours.md`, `cv.md`'s companion pages, `a-propos`, `confidentialite`, `contact`.
-- The English side is one page (remote work). If the remote-work angle proves worth it, it needs its own sub-pages.
+- Arabic covers nine of twenty pages. Still French only: a-propos, confidentialite, contact, and the FR landing copy.
+- The English side is one page (remote work).
 - The concours list is the recurring commitment: every Friday, `content/concours.md` and `content/ar-concours.md`.
 
 ## How this site is built and deployed
