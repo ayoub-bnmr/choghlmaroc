@@ -5,6 +5,8 @@ slug: ar
 layout: page
 lang: ar
 dir: rtl
+label_home: الرئيسية
+label_updated: آخر تحديث
 date: 2026-12-20
 updated: 2026-12-20
 priority: 0.9
