@@ -1,0 +1,37 @@
+{
+  "name": "Choghl",
+  "tagline": "Trouver un premier emploi au Maroc : concours ouverts cette semaine, CV qui passe le premier tri, entretien, et ce que dit vraiment un premier contrat.",
+  "base_url": "https://choghlmaroc.surge.sh",
+  "default_lang": "fr",
+  "dir": "ltr",
+  "publisher": "Ayoub Bnmr",
+  "goatcounter": "https://choghlmaroc.goatcounter.com/count",
+  "default_image": "assets/share.jpg",
+  "label_home": "Accueil",
+  "label_updated": "Mis à jour le",
+  "label_checked_sep": " · Vérifié le ",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+  "nav": [
+    {
+      "slug": "concours",
+      "label": "Concours"
+    },
+    {
+      "slug": "cv",
+      "label": "CV"
+    },
+    {
+      "slug": "entretien",
+      "label": "Entretien"
+    },
+    {
+      "slug": "premier-emploi",
+      "label": "Premier emploi"
+    }
+  ],
+  "ads": {
+    "top": "",
+    "bottom": ""
+  },
+  "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Choghl</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Cette page n'existe pas. Revenez à <a href=\"/\">l'accueil</a> ou à la <a href=\"/concours/\">liste des concours</a>.</p></main></body></html>"
+}
