@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://choghlmaroc.surge.sh/sitemap.xml
+Sitemap: https://ayoub-bnmr.github.io/choghlmaroc/sitemap.xml
