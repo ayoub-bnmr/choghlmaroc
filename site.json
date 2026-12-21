@@ -34,9 +34,9 @@
     }
   ],
   "ads": {
-    "top": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>",
-    "mid": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>",
-    "bottom": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>"
+    "top": "",
+    "mid": "",
+    "bottom": ""
   },
   "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Choghl</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Cette page n'existe pas. Revenez à <a href=\"/\">l'accueil</a> ou à la <a href=\"/concours/\">liste des concours</a>.</p></main></body></html>",
   "nav_ar": [
@@ -65,5 +65,5 @@
       "label": "English"
     }
   ],
-  "ads_lib": "<script id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>"
+  "ads_lib": ""
 }
