@@ -65,6 +65,6 @@
       "label": "English"
     }
   ],
-  "ads_lib": "<script id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>",
+  "ads_lib": "<script async id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>",
   "footer_note": "Nothing here is sold. The concours list is checked against emploi-public.ma."
 }
