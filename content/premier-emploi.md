@@ -4,51 +4,51 @@ description: Période d'essai, CNSS, salaire brut et net, contrat à durée dét
 slug: premier-emploi
 layout: article
 date: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-22
 priority: 0.7
 changefreq: monthly
 faq: yes
 ---
-<p class="lead">Signer son premier contrat sans le lire est la façon la plus simple de découvrir six mois plus tard qu'on n'a pas de couverture sociale, ou qu'on est payé moins que ce qui avait été dit à l'entretien. Voici ce qui compte, dans l'ordre.</p>
+<p class="lead">Un premier contrat de travail se lit en trois endroits : la durée, la rémunération, et ce qui se passe à la fin. Le reste compte, mais c'est là que se jouent les malentendus. Voici ce qu'il faut vérifier avant de signer, et ce qu'il faut demander quand une clause n'est pas claire.</p>
 
-<h2>Les trois types de contrat</h2>
+<h2>Ce qu'un contrat doit contenir</h2>
 <ul>
-<li><strong>CDI (durée indéterminée)</strong> : la forme normale. Il ne peut être rompu que dans les cas prévus par le code du travail.</li>
-<li><strong>CDD (durée déterminée)</strong> : pour un travail temporaire ou un remplacement. Il doit être écrit, daté, et préciser son terme. Un CDD sans terme écrit est un problème.</li>
-<li><strong>Stage</strong> : un contrat de stage n'est pas un contrat de travail. Il doit préciser la durée, l'indemnité et l'établissement qui encadre le stage.</li>
+<li>Le poste et les tâches principales, pas seulement un titre.</li>
+<li>La durée : indéterminée, déterminée, ou essai. Un contrat à durée déterminée doit indiquer son terme.</li>
+<li>La rémunération : montant brut, primes éventuelles, et date de paiement.</li>
+<li>Les horaires et le lieu de travail.</li>
+<li>La période d'essai et sa durée.</li>
+<li>Les congés payés.</li>
 </ul>
-
-<h2>Ce qui doit être écrit noir sur blanc</h2>
-<ul>
-<li>Le poste et les tâches principales.</li>
-<li>Le salaire brut mensuel, et la date de paiement.</li>
-<li>La durée du travail et les jours de repos.</li>
-<li>La période d'essai, si elle existe, et sa durée.</li>
-<li>La convention collective applicable, s'il y en a une.</li>
-<li>Le lieu de travail.</li>
-</ul>
-<p>Si un de ces points n'est pas écrit, demandez qu'il le soit avant de signer. Une promesse orale ne vaut presque rien en cas de désaccord.</p>
-
-<h2>Brut, net, et cotisations</h2>
-<p>Le salaire annoncé est presque toujours le brut. Le net est ce que vous recevez après les cotisations salariales, principalement la CNSS (sécurité sociale) et l'AMO (assurance maladie obligatoire), et après l'impôt sur le revenu. Les taux exacts figurent sur votre fiche de paie et changent avec les lois de finances : nous ne donnons pas de pourcentage ici pour ne pas vous induire en erreur avec un chiffre périmé. Demandez à voir un bulletin de paie avant de signer, c'est normal et cela se fait.</p>
-
-<h2>La CNSS : à vérifier soi-même</h2>
-<p>Un employeur doit vous déclarer à la CNSS. Cette déclaration ouvre vos droits : maladie, retraite, allocations familiales. Elle ne se voit pas sur le contrat, elle se vérifie. Demandez votre numéro d'immatriculation CNSS et gardez une copie de votre contrat. Si après trois mois vous n'avez ni numéro ni bulletin de paie, quelque chose ne va pas.</p>
 
 <h2>La période d'essai</h2>
-<p>Elle permet à l'employeur de rompre le contrat sans préavis pendant une durée limitée, et elle vous permet de partir aussi. Sa durée dépend du type de contrat et du poste ; elle doit être écrite. Pendant cette période, vous avez déjà des droits : salaire, sécurité sociale, conditions de travail.</p>
+<p>C'est la clause la plus mal comprise. Pendant l'essai, chacune des deux parties peut mettre fin au contrat plus simplement. Sa durée doit être écrite, et elle ne peut pas être prolongée sans accord.</p>
+<p>Demandez ce qui se passe à la fin de l'essai : confirmation écrite, ou silence ? Le silence n'est pas une confirmation dans tous les cas, et il vaut mieux le savoir avant.</p>
 
-<h2>Les questions à poser avant de signer</h2>
+<h2>Le salaire : brut, net, et ce qu'il y a entre les deux</h2>
+<p>Le montant écrit sur un contrat est presque toujours brut. Entre le brut et ce que vous recevez, il y a les cotisations sociales. Demandez une simulation de net avant de signer, ou demandez au moins quelles cotisations s'appliquent.</p>
+<p>À titre de repère, le salaire minimum dans les activités non agricoles est passé à 3 422,72 DH de salaire mensuel net au 1er janvier 2026 selon le communiqué officiel du Chef du Gouvernement, et les cabinets de recrutement calculent environ 3 192,03 DH nets à partir de ce même montant pris comme brut. L'écart entre les deux lectures est réel : fiez-vous à votre bulletin de paie, et demandez une simulation avant de signer.</p>
+
+<h2>Ce qui se passe à la fin</h2>
 <ul>
-<li>Le salaire indiqué est-il brut ou net ?</li>
-<li>Quand est la première paie, et comment est-elle versée ?</li>
-<li>Y a-t-il une période d'essai, et de combien de temps ?</li>
-<li>Qui s'occupe de la déclaration CNSS, et sous quel délai ?</li>
-<li>Les heures supplémentaires sont-elles payées, et à quel taux ?</li>
+<li>Préavis : sa durée et ce qu'il implique des deux côtés.</li>
+<li>Solde de tout compte : congés non pris, salaire du dernier mois.</li>
+<li>Attestation de travail : demandez-la, elle sert pour la suite.</li>
 </ul>
 
-<h3>Dois-je signer tout de suite ?</h3>
-<p>Non. Demandez à emporter le contrat une nuit pour le lire. Un employeur sérieux l'accepte ; un employeur qui refuse de vous laisser lire ce que vous signez vous dit déjà quelque chose d'utile.</p>
+<h2>Les questions à poser avant de signer</h2>
+<ol>
+<li>Qui est mon responsable direct ?</li>
+<li>Quels sont les horaires réels, au-delà de ce qui est écrit ?</li>
+<li>Y a-t-il des heures supplémentaires, et comment sont-elles payées ?</li>
+<li>Quand est versé le salaire, et par quel moyen ?</li>
+<li>Que se passe-t-il si le poste change après l'essai ?</li>
+</ol>
 
-<h3>Et si le contrat est en arabe et que je lis mieux le français ?</h3>
-<p>Demandez une version dans la langue que vous lisez le mieux, ou faites-vous accompagner pour la lecture. Signer un document qu'on ne comprend pas est le risque le plus évitable de tous.</p>
+<h2>Si une clause n'est pas claire</h2>
+<p>Demandez une explication écrite avant de signer. Un employeur sérieux répond. Et gardez toujours votre exemplaire signé : sans copie, vous n'avez pas de preuve de ce qui a été convenu.</p>
+
+<h2>Pour la suite</h2>
+<p>Une fois en poste, les règles non écrites comptent autant que le contrat, et c'est souvent là que les premiers emplois se compliquent. Si vous voulez aller plus loin sur ce terrain, <a href="https://payhip.com/b/0Nn9g" rel="nofollow sponsored">how to handle office politics at work</a> traite précisément de ce qui n'est écrit nulle part.</p>
+
+<p class="src"><strong>Sources :</strong> <a href="https://www.cg.gov.ma/fr/node/12882" rel="nofollow">Chef du Gouvernement, communiqué du 17 avril 2026</a> (3 422,72 DH net au 1er janvier 2026) &middot; <a href="https://bestprofil.ma/smig-maroc-2026/" rel="nofollow">Best Profil, SMIG 2026</a> (3 192,03 DH net après CNSS et AMO).</p>

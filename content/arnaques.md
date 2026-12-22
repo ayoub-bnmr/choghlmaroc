@@ -4,31 +4,47 @@ description: Reconnaître une fausse offre d'emploi, une fausse formation payant
 slug: arnaques
 layout: article
 date: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-22
 priority: 0.6
 changefreq: monthly
 ---
-<p class="lead">Une offre d'emploi qui demande de l'argent n'est pas une offre d'emploi. C'est la règle qui permet d'éviter la plupart des arnaques. Voici les cinq formes qui reviennent le plus.</p>
+<p class="lead">Une arnaque à l'emploi se reconnaît à trois signes, et un seul suffit pour arrêter : on vous demande de payer, on vous presse, et tout passe par un canal privé. Un employeur ne fait jamais payer un candidat pour un poste. Voici les schémas courants au Maroc et ce qu'il faut vérifier avant d'envoyer quoi que ce soit.</p>
 
-<h2>1. Les frais de dossier</h2>
-<p>« Payez 200 dirhams pour le dossier, le poste est à vous. » Aucun employeur sérieux ne fait payer une candidature. Un concours public a un dépôt gratuit ou des frais fixés par l'administration, payés à la trésorerie, jamais à un individu sur WhatsApp.</p>
-
-<h2>2. La fausse convocation à un concours</h2>
-<p>Un message avec un logo officiel, une convocation en PDF et un lien pour « confirmer votre place » contre un paiement. Les convocations aux concours publics arrivent par le portail officiel ou par l'administration concernée, pas par un lien de paiement. Vérifiez toujours sur <a href="https://www.emploi-public.ma/" rel="nofollow">emploi-public.ma</a> avant de cliquer.</p>
-
-<h2>3. La formation qui garantit un emploi</h2>
-<p>Une formation peut être utile ; aucune ne garantit un emploi. Méfiez-vous des « 100 % de placement » et des prix élevés payés d'avance. Demandez le nom des entreprises qui ont recruté les anciens élèves, et vérifiez-en une.</p>
-
-<h2>4. Le travail à distance qui demande une carte bancaire</h2>
-<p>« Travaillez de chez vous, 300 dirhams par jour. » Puis on vous demande vos coordonnées bancaires « pour vous payer ». Ensuite, on vous demande d'avancer de l'argent pour un « kit » ou une « formation obligatoire ». Un vrai employeur ne fait jamais avancer d'argent à un salarié.</p>
-
-<h2>5. L'offre qui demande vos papiers avant tout entretien</h2>
-<p>Une copie de la carte d'identité, un RIB et une photo peuvent servir à ouvrir un compte ou un crédit en votre nom. Envoyez ces pièces quand un employeur est identifié, après un entretien, et jamais à une adresse email générique créée la veille.</p>
-
-<h2>Comment vérifier en trois minutes</h2>
+<h2>Les trois signes</h2>
 <ul>
-<li>Cherchez le nom de l'entreprise et le numéro de l'annonce sur le portail officiel.</li>
-<li>Regardez si le site de l'entreprise existe et si l'adresse email utilise son domaine, pas une adresse gratuite.</li>
-<li>Ne payez jamais rien avant d'avoir rencontré quelqu'un en personne, dans des locaux identifiables.</li>
-<li>En cas de doute, demandez à la Direction régionale de l'emploi ou à l'ANAPEC : c'est gratuit et c'est leur rôle.</li>
+<li><strong>Payer pour travailler :</strong> frais de dossier, formation obligatoire payante, matériel à acheter, caution. Aucun de ces paiements n'est normal.</li>
+<li><strong>L'urgence :</strong> « aujourd'hui seulement », « le poste part demain ». L'urgence sert à empêcher de vérifier.</li>
+<li><strong>Le canal privé :</strong> recrutement uniquement par WhatsApp, sans adresse d'entreprise ni contrat.</li>
 </ul>
+
+<h2>Les schémas courants</h2>
+<ul>
+<li><strong>La fausse offre d'emploi à l'étranger :</strong> on vous demande de payer le visa ou le billet avant de partir. Le poste n'existe pas.</li>
+<li><strong>Le travail à domicile payant à l'avance :</strong> vous achetez le matériel ou la matière première, et il n'y a plus personne.</li>
+<li><strong>Le faux recruteur qui demande vos documents :</strong> copie de carte nationale, RIB, code SMS. Les documents servent ensuite à ouvrir un compte ou un crédit en votre nom.</li>
+<li><strong>La formation qui garantit un emploi :</strong> vous payez la formation, et l'emploi garanti n'arrive jamais.</li>
+<li><strong>Le parrainage :</strong> on vous fait payer pour « entrer » dans un réseau de vente, et le gain vient des nouveaux arrivants, pas du produit.</li>
+</ul>
+
+<h2>Ce qu'il faut vérifier</h2>
+<ul>
+<li>Le nom exact de la société et son existence dans un registre officiel.</li>
+<li>Une adresse physique, pas seulement un numéro de téléphone mobile.</li>
+<li>L'annonce publiée sur un site d'emploi connu, pas seulement dans un message privé.</li>
+<li>Une recherche du nom avec le mot « arnaque » ou « plainte ».</li>
+<li>Une rencontre dans des locaux, avant tout document.</li>
+</ul>
+
+<h2>Ce qu'il ne faut jamais envoyer</h2>
+<ul>
+<li>Une copie de la carte nationale avant d'avoir vu les locaux et signé un contrat.</li>
+<li>Un RIB avant la signature.</li>
+<li>Un code reçu par SMS, quel que soit le prétexte.</li>
+<li>De l'argent, sous n'importe quelle forme.</li>
+</ul>
+
+<h2>Le contrat avant tout</h2>
+<p>Aucun travail sérieux ne commence sans contrat écrit. Un employeur qui refuse de signer avant le premier jour est un employeur à éviter, quelle que soit la promesse.</p>
+
+<h2>Ce que cette page ne donne pas</h2>
+<p>Aucune liste de sociétés à éviter : elle serait incomplète et vite fausse, et donnerait une fausse sécurité pour ce qui n'y figure pas. Les signes, eux, restent valables.</p>
