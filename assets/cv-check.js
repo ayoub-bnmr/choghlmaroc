@@ -42,7 +42,7 @@
     else if (pct >= 50) { verdict = "La base est là, mais le premier tri se joue sur ce qui manque."; }
     else { verdict = "À retravailler avant d'envoyer : ce sont les points qui font éliminer."; }
 
-    var html = "<p class=\"cvc-score\"><strong>" + done + " / " + total + "</strong> points (" + pct + "٪)</p>";
+    var html = "<p class=\"cvc-score\"><strong>" + done + " / " + total + "</strong> points (" + pct + " %)</p>";
     html += "<p class=\"cvc-verdict\">" + verdict + "</p>";
     if (missing.length) {
       html += "<p>Ce qui manque :</p><ul>";
