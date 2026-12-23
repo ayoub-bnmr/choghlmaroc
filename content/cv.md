@@ -8,8 +8,52 @@ updated: 2026-12-22
 priority: 0.8
 changefreq: monthly
 faq: yes
+script: assets/cv-check.js
 ---
 <p class="lead">Un CV ne raconte pas une vie : il répond en dix secondes à trois questions. Quel poste ? Quelles compétences pour ce poste ? Où vous joindre ? Tout le reste est secondaire, et tout ce qui gêne ces trois réponses fait éliminer. Voici la structure qui passe le premier tri au Maroc, les erreurs qui coûtent, et ce qui change quand le CV est lu par un logiciel avant un humain.</p>
+
+<style>
+.cvc{border:1px solid #d8cfc2;border-radius:10px;padding:14px 16px;margin:22px 0;background:#fbf8f3}
+.cvc h2{margin-top:0}
+.cvc ul{list-style:none;padding:0;margin:10px 0}
+.cvc li{padding:6px 0;border-bottom:1px solid #ece4d8}
+.cvc label{display:flex;gap:9px;align-items:flex-start;cursor:pointer}
+.cvc input{margin-top:3px}
+.cvc .cvc-track{height:8px;background:#e7dfd3;border-radius:4px;overflow:hidden;margin:6px 0 12px}
+.cvc .cvc-track span{display:block;height:100%;width:0;background:#20613a;transition:width .2s}
+.cvc .cvc-score{font-size:1.05em;margin:8px 0 4px}
+.cvc .cvc-verdict{margin:0 0 8px}
+.cvc .cvc-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.cvc button{padding:7px 14px;border:1px solid #c9c0b3;border-radius:6px;background:#fff;font:inherit;cursor:pointer}
+.cvc .cvc-note{font-size:.86em;color:#6b6257;margin-top:8px}
+@media print{.cvc .cvc-btns{display:none}}
+</style>
+<div class="cvc" id="cvc">
+<h2>Vérifiez votre CV en deux minutes</h2>
+<p>Les douze points qu'un recruteur marocain vérifie en premier sur un CV de premier emploi. Cochez ce qui est déjà vrai : le score et ce qui manque s'affichent en dessous.</p>
+<div class="cvc-track"><span id="cvc-bar"></span></div>
+<ul>
+<li><label><input type="checkbox" id="cvc-photo"> Une photo professionnelle, fond neutre, tenue correcte</label></li>
+<li><label><input type="checkbox" id="cvc-page"> Le CV tient sur une seule page</label></li>
+<li><label><input type="checkbox" id="cvc-phone"> Numéro de téléphone au format +212, joignable et avec WhatsApp</label></li>
+<li><label><input type="checkbox" id="cvc-email"> Adresse email professionnelle (prenom.nom@…), pas de surnom</label></li>
+<li><label><input type="checkbox" id="cvc-titre"> Un titre en haut qui dit le poste visé, pas « CV »</label></li>
+<li><label><input type="checkbox" id="cvc-formation"> La formation en premier, avec l'établissement et l'année</label></li>
+<li><label><input type="checkbox" id="cvc-stages"> Stages, projets ou activités, avec des dates et un résultat concret</label></li>
+<li><label><input type="checkbox" id="cvc-skills"> Compétences techniques listées, avec un niveau honnête</label></li>
+<li><label><input type="checkbox" id="cvc-langues"> Langues avec le niveau réel (parlé et écrit)</label></li>
+<li><label><input type="checkbox" id="cvc-ats"> Pas de colonnes, d'icônes ou de graphiques qui cassent la lecture automatique</label></li>
+<li><label><input type="checkbox" id="cvc-pdf"> Envoyé en PDF, nommé prenom-nom-cv.pdf</label></li>
+<li><label><input type="checkbox" id="cvc-ortho"> Relu : aucune faute d'orthographe ni de ponctuation</label></li>
+</ul>
+<div id="cvc-out" aria-live="polite"></div>
+<div class="cvc-btns">
+<button type="button" id="cvc-reset">Tout décocher</button>
+<button type="button" id="cvc-print">Imprimer la liste</button>
+</div>
+<p class="cvc-note">Les cases restent dans votre navigateur ; rien n'est envoyé. Aucun score ne remplace la relecture d'un proche.</p>
+</div>
+
 
 <h2>La structure, dans l'ordre</h2>
 <ol>
