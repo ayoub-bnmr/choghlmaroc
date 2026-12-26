@@ -4,14 +4,14 @@ description: Liste vérifiée des concours et recrutements publics ouverts au Ma
 slug: concours
 layout: article
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 priority: 0.9
 changefreq: weekly
 print: yes
 ---
 <p class="lead">Cette liste est vérifiée sur <a href="https://www.emploi-public.ma/" rel="nofollow">emploi-public.ma</a>, le portail national du recrutement public, et refabriquée chaque vendredi. Une ligne n'entre ici que si l'annonce est encore ouverte au moment de la vérification.</p>
 
-<p><em>Liste du 25 décembre 2026, valable pour la semaine du 28 décembre 2026 au 3 janvier 2027. Vérifiée le 25 décembre à 09h30 (heure du Maroc).</em></p>
+<p><em>Liste du 26 décembre 2026, valable pour la semaine du 28 décembre 2026 au 3 janvier 2027. Vérifiée le 26 décembre à 09h20 (heure du Maroc).</em></p>
 
 <h2>Délais qui tombent cette semaine</h2>
 <ul>
@@ -33,6 +33,11 @@ print: yes
 <li><strong>Cadres de gestion et de supervision, grade A</strong> : Conseil national des droits de l'homme, 2 postes, dépôt électronique. Réf. 45325/26. Dépôt jusqu'au 8 janvier 2027 à 16h30, épreuve le 31 janvier 2027.</li>
 <li><strong>Cadres de gestion et de supervision, grade B</strong> : même institution, 5 postes. Réf. 45326/26. Même date limite.</li>
 <li><strong>Technicien de quatrième grade, échelle 8</strong> : ministère de la Santé et de la Protection sociale, 70 postes. Réf. 45365/26. Dépôt jusqu'au 12 mars 2027 à 16h30, épreuve le 28 mars 2027.</li>
+<li><strong>Ingénieur d'État de premier grade, échelle 11</strong> : ministère de l'Industrie, du Commerce, de l'Investissement et de l'Insertion économique, 13 postes, dépôt électronique. Réf. 45398/26. Dépôt jusqu'au 13 janvier 2027 à 16h30, épreuve le 21 mars 2027.</li>
+<li><strong>Administrateur de deuxième grade, échelle 11</strong> : même ministère, 13 postes, dépôt électronique. Réf. 45399/26. Même date limite, même date d'épreuve.</li>
+<li><strong>Administrateur de troisième grade, échelle 10</strong> : même ministère, 2 postes, dépôt électronique. Réf. 45400/26. Même date limite.</li>
+<li><strong>Technicien de troisième grade, échelle 9</strong> : même ministère, 5 postes, dépôt électronique. Réf. 45401/26. Même date limite.</li>
+<li><strong>Assistant technique de deuxième grade</strong> : même ministère, 2 postes, dépôt électronique. Réf. 45402/26. Même date limite.</li>
 </ul>
 
 <p><em>Les annonces dont le dépôt fermait le 26 décembre ne sont pas ici : elles sont closes quand vous lisez cette liste.</em></p>
