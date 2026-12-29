@@ -4,18 +4,17 @@ description: Liste vérifiée des concours et recrutements publics ouverts au Ma
 slug: concours
 layout: article
 date: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-29
 priority: 0.9
 changefreq: weekly
 print: yes
 ---
 <p class="lead">Cette liste est vérifiée sur <a href="https://www.emploi-public.ma/" rel="nofollow">emploi-public.ma</a>, le portail national du recrutement public, et refabriquée chaque vendredi. Une ligne n'entre ici que si l'annonce est encore ouverte au moment de la vérification.</p>
 
-<p><em>Liste du 26 décembre 2026, valable pour la semaine du 28 décembre 2026 au 3 janvier 2027. Vérifiée le 26 décembre à 09h20 (heure du Maroc).</em></p>
+<p><em>Liste du 29 décembre 2026, valable pour la semaine du 28 décembre 2026 au 3 janvier 2027. Vérifiée le 29 décembre à 09h10 (heure du Maroc).</em></p>
 
 <h2>Délais qui tombent cette semaine</h2>
 <ul>
-<li><strong>Assistant technique de deuxième grade</strong> : ministère de la Famille, de la Solidarité et de l'Égalité, 1 poste, dépôt électronique. Réf. 45273/26. Dépôt jusqu'au <strong>28 décembre 2026 à 16h00</strong>, épreuve le 10 janvier 2027.</li>
 <li><strong>Pharmacien de premier grade, échelle 11</strong> : ministère de la Santé et de la Protection sociale, 10 postes. Réf. 45275/26. Dépôt jusqu'au <strong>30 décembre 2026 à 16h30</strong>, épreuve le 3 janvier 2027.</li>
 <li><strong>Chirurgien-dentiste de premier grade, échelle 11</strong> : même ministère, 6 postes. Réf. 45276/26. Même date limite, même date d'épreuve.</li>
 <li><strong>Professeur habilité de grade A, échelle 11</strong> : ministère de l'Aménagement du territoire national, de l'Urbanisme, de l'Habitat et de la Politique de la ville. Six concours distincts, 10 postes en tout, réf. 45297 à 45302/26. Dépôt jusqu'au <strong>31 décembre 2026 à 16h00</strong>, épreuve le 4 janvier 2027.</li>
