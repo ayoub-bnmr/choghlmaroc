@@ -4,19 +4,17 @@ description: Liste vérifiée des concours et recrutements publics ouverts au Ma
 slug: concours
 layout: article
 date: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-31
 priority: 0.9
 changefreq: weekly
 print: yes
 ---
 <p class="lead">Cette liste est vérifiée sur <a href="https://www.emploi-public.ma/" rel="nofollow">emploi-public.ma</a>, le portail national du recrutement public, et refabriquée chaque vendredi. Une ligne n'entre ici que si l'annonce est encore ouverte au moment de la vérification.</p>
 
-<p><em>Liste du 29 décembre 2026, valable pour la semaine du 28 décembre 2026 au 3 janvier 2027. Vérifiée le 29 décembre à 09h10 (heure du Maroc).</em></p>
+<p><em>Liste du 31 décembre 2026, valable pour la semaine du 28 décembre 2026 au 3 janvier 2027. Vérifiée le 31 décembre à 09h25 (heure du Maroc).</em></p>
 
 <h2>Délais qui tombent cette semaine</h2>
 <ul>
-<li><strong>Pharmacien de premier grade, échelle 11</strong> : ministère de la Santé et de la Protection sociale, 10 postes. Réf. 45275/26. Dépôt jusqu'au <strong>30 décembre 2026 à 16h30</strong>, épreuve le 3 janvier 2027.</li>
-<li><strong>Chirurgien-dentiste de premier grade, échelle 11</strong> : même ministère, 6 postes. Réf. 45276/26. Même date limite, même date d'épreuve.</li>
 <li><strong>Professeur habilité de grade A, échelle 11</strong> : ministère de l'Aménagement du territoire national, de l'Urbanisme, de l'Habitat et de la Politique de la ville. Six concours distincts, 10 postes en tout, réf. 45297 à 45302/26. Dépôt jusqu'au <strong>31 décembre 2026 à 16h00</strong>, épreuve le 4 janvier 2027.</li>
 <li><strong>Technicien de troisième grade, échelle 9</strong> : ministère de l'Équipement et de l'Eau et des Forêts, 10 postes, dépôt électronique. Réf. 45337/26. Dépôt jusqu'au <strong>31 décembre 2026 à 16h30</strong>, épreuve le 9 janvier 2027.</li>
 <li><strong>Technicien de troisième grade, échelle 9</strong> : ministère de l'Intérieur, province de Fquih Ben Salah, 2 postes, dépôt électronique. Réf. 45315/26. Dépôt jusqu'au <strong>3 janvier 2027 à 16h30</strong>, épreuve le 14 février 2027.</li>
@@ -37,6 +35,8 @@ print: yes
 <li><strong>Administrateur de troisième grade, échelle 10</strong> : même ministère, 2 postes, dépôt électronique. Réf. 45400/26. Même date limite.</li>
 <li><strong>Technicien de troisième grade, échelle 9</strong> : même ministère, 5 postes, dépôt électronique. Réf. 45401/26. Même date limite.</li>
 <li><strong>Assistant technique de deuxième grade</strong> : même ministère, 2 postes, dépôt électronique. Réf. 45402/26. Même date limite.</li>
+<li><strong>Inspecteur des finances, échelle 11</strong> : ministère de l'Économie et des Finances, 25 postes. Réf. 45450/26. Dépôt jusqu'au 13 janvier 2027 à 16h30, épreuve le 31 janvier 2027.</li>
+<li><strong>Médecin de premier grade, échelle 11</strong> : ministère de la Santé et de la Protection sociale, 25 postes. Réf. 45460/26. Dépôt jusqu'au 21 janvier 2027 à 16h30, épreuve le 24 janvier 2027.</li>
 </ul>
 
 <p><em>Les annonces dont le dépôt fermait le 26 décembre ne sont pas ici : elles sont closes quand vous lisez cette liste.</em></p>
