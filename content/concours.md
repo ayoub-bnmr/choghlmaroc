@@ -4,42 +4,41 @@ description: Liste vérifiée des concours et recrutements publics ouverts au Ma
 slug: concours
 layout: article
 date: 2026-12-25
-updated: 2026-12-31
+updated: 2027-01-01
 priority: 0.9
 changefreq: weekly
 print: yes
 ---
 <p class="lead">Cette liste est vérifiée sur <a href="https://www.emploi-public.ma/" rel="nofollow">emploi-public.ma</a>, le portail national du recrutement public, et refabriquée chaque vendredi. Une ligne n'entre ici que si l'annonce est encore ouverte au moment de la vérification.</p>
 
-<p><em>Liste du 31 décembre 2026, valable pour la semaine du 28 décembre 2026 au 3 janvier 2027. Vérifiée le 31 décembre à 09h25 (heure du Maroc).</em></p>
+<p><em>Liste du 1er janvier 2027, valable pour la semaine du 4 au 10 janvier 2027. Vérifiée le 1er janvier à 09h05 (heure du Maroc).</em></p>
 
 <h2>Délais qui tombent cette semaine</h2>
 <ul>
-<li><strong>Professeur habilité de grade A, échelle 11</strong> : ministère de l'Aménagement du territoire national, de l'Urbanisme, de l'Habitat et de la Politique de la ville. Six concours distincts, 10 postes en tout, réf. 45297 à 45302/26. Dépôt jusqu'au <strong>31 décembre 2026 à 16h00</strong>, épreuve le 4 janvier 2027.</li>
-<li><strong>Technicien de troisième grade, échelle 9</strong> : ministère de l'Équipement et de l'Eau et des Forêts, 10 postes, dépôt électronique. Réf. 45337/26. Dépôt jusqu'au <strong>31 décembre 2026 à 16h30</strong>, épreuve le 9 janvier 2027.</li>
-<li><strong>Technicien de troisième grade, échelle 9</strong> : ministère de l'Intérieur, province de Fquih Ben Salah, 2 postes, dépôt électronique. Réf. 45315/26. Dépôt jusqu'au <strong>3 janvier 2027 à 16h30</strong>, épreuve le 14 février 2027.</li>
-<li><strong>Architecte de premier grade, échelle 11</strong> : même province, 1 poste. Réf. 45314/26. Même date limite.</li>
-<li><strong>Ingénieur d'État de premier grade, échelle 11</strong> : même province, 1 poste. Réf. 45311/26. Même date limite.</li>
+<li><strong>Médecin de premier grade, échelle 11</strong> : ministère de la Santé et de la Protection sociale, 8 postes. Réf. 45279/26. Dépôt jusqu'au <strong>4 janvier 2027 à 16h30</strong>, épreuve le 10 janvier 2027.</li>
+<li><strong>Pharmacien de premier grade, échelle 11</strong> : même ministère, 4 postes. Réf. 45280/26. Même date limite.</li>
+<li><strong>Chirurgien-dentiste de premier grade, échelle 11</strong> : même ministère, 6 postes. Réf. 45281/26. Même date limite.</li>
+<li><strong>Cadres de gestion et de supervision, grade A</strong> : Conseil national des droits de l'homme, 2 postes, dépôt électronique. Réf. 45325/26. Dépôt jusqu'au <strong>8 janvier 2027 à 16h30</strong>, épreuve le 31 janvier 2027.</li>
+<li><strong>Cadres de gestion et de supervision, grade B</strong> : même institution, 5 postes. Réf. 45326/26. Même date limite.</li>
 </ul>
 
 <h2>Aussi ouverts, délais plus tard</h2>
 <ul>
-<li><strong>Médecin de premier grade, échelle 11</strong> : ministère de la Santé et de la Protection sociale, 8 postes. Réf. 45279/26. Dépôt jusqu'au 4 janvier 2027 à 16h30, épreuve le 10 janvier 2027.</li>
-<li><strong>Pharmacien de premier grade, échelle 11</strong> : même ministère, 4 postes. Réf. 45280/26. Même date limite.</li>
-<li><strong>Chirurgien-dentiste de premier grade, échelle 11</strong> : même ministère, 6 postes. Réf. 45281/26. Même date limite.</li>
-<li><strong>Cadres de gestion et de supervision, grade A</strong> : Conseil national des droits de l'homme, 2 postes, dépôt électronique. Réf. 45325/26. Dépôt jusqu'au 8 janvier 2027 à 16h30, épreuve le 31 janvier 2027.</li>
-<li><strong>Cadres de gestion et de supervision, grade B</strong> : même institution, 5 postes. Réf. 45326/26. Même date limite.</li>
 <li><strong>Technicien de quatrième grade, échelle 8</strong> : ministère de la Santé et de la Protection sociale, 70 postes. Réf. 45365/26. Dépôt jusqu'au 12 mars 2027 à 16h30, épreuve le 28 mars 2027.</li>
+<li><strong>Inspecteur des finances, échelle 11</strong> : ministère de l'Économie et des Finances, 25 postes. Réf. 45450/26. Dépôt jusqu'au 13 janvier 2027 à 16h30, épreuve le 31 janvier 2027.</li>
 <li><strong>Ingénieur d'État de premier grade, échelle 11</strong> : ministère de l'Industrie, du Commerce, de l'Investissement et de l'Insertion économique, 13 postes, dépôt électronique. Réf. 45398/26. Dépôt jusqu'au 13 janvier 2027 à 16h30, épreuve le 21 mars 2027.</li>
 <li><strong>Administrateur de deuxième grade, échelle 11</strong> : même ministère, 13 postes, dépôt électronique. Réf. 45399/26. Même date limite, même date d'épreuve.</li>
 <li><strong>Administrateur de troisième grade, échelle 10</strong> : même ministère, 2 postes, dépôt électronique. Réf. 45400/26. Même date limite.</li>
 <li><strong>Technicien de troisième grade, échelle 9</strong> : même ministère, 5 postes, dépôt électronique. Réf. 45401/26. Même date limite.</li>
 <li><strong>Assistant technique de deuxième grade</strong> : même ministère, 2 postes, dépôt électronique. Réf. 45402/26. Même date limite.</li>
-<li><strong>Inspecteur des finances, échelle 11</strong> : ministère de l'Économie et des Finances, 25 postes. Réf. 45450/26. Dépôt jusqu'au 13 janvier 2027 à 16h30, épreuve le 31 janvier 2027.</li>
+<li><strong>Assistant administratif de deuxième grade</strong> : ministère de l'Économie et des Finances, 100 postes. Réf. 45477/26. Dépôt jusqu'au 14 janvier 2027 à 16h30, épreuve le 31 janvier 2027.</li>
+<li><strong>Technicien de troisième grade, échelle 9</strong> : ministère de l'Intérieur, 120 postes, dépôt électronique. Réf. 45516/26. Dépôt jusqu'au 14 janvier 2027 à 16h30, épreuve le 24 janvier 2027.</li>
+<li><strong>Ingénieur d'État de premier grade, échelle 11</strong> : ministère de l'Intérieur, 40 postes, dépôt électronique. Réf. 45517/26. Dépôt jusqu'au 14 janvier 2027 à 16h30, épreuve le 24 janvier 2027.</li>
+<li><strong>Professeur de l'enseignement secondaire qualifiant, échelle 11</strong> : ministère de l'Éducation nationale, du Préscolaire et des Sports, 6 000 postes. Réf. 45531/26. Dépôt jusqu'au 14 janvier 2027, épreuve le 23 janvier 2027.</li>
 <li><strong>Médecin de premier grade, échelle 11</strong> : ministère de la Santé et de la Protection sociale, 25 postes. Réf. 45460/26. Dépôt jusqu'au 21 janvier 2027 à 16h30, épreuve le 24 janvier 2027.</li>
 </ul>
 
-<p><em>Les annonces dont le dépôt fermait le 26 décembre ne sont pas ici : elles sont closes quand vous lisez cette liste.</em></p>
+<p><em>Les annonces dont le dépôt fermait le 31 décembre ou le 3 janvier ne sont pas ici : elles sont closes quand vous lisez cette liste.</em></p>
 
 <h2>Comment lire cette liste</h2>
 <ul>
