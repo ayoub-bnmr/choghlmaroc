@@ -66,7 +66,7 @@
   }
  ],
  "ads_lib": "",
- "footer_note": "Nothing here is sold. The concours list is checked against emploi-public.ma.",
+ "footer_note": "Everything on this site is free. The concours list is checked against emploi-public.ma.",
  "daily_label": "À lire aujourd'hui",
  "daily_label_ar": "نصيحة اليوم",
  "popunder": "<script type=\"text/javascript\" data-cfasync=\"false\">\n/*<![CDATA[/* */\n(function(){var k=window,y=\"e26532f8a2e4f1ba7c7d998bd2d2590e\",i=[[\"siteId\",202-350-30+158+5332468],[\"minBid\",0],[\"popundersPerIP\",\"0\"],[\"delayBetween\",0],[\"default\",false],[\"defaultPerDay\",0],[\"topmostLayer\",\"auto\"]],g=[\"d3d3LmNkbjRhZHMuY29tL2JWTS9tc2hhNTEyLm1pbi5qcw==\",\"ZDNnNW92Zm5nanc5YncuY2xvdWRmcm9udC5uZXQvZS9OaXIvY2pxdWVyeS5hdHdoby5taW4uY3Nz\"],e=-1,j,u,q=function(){clearTimeout(u);e++;if(g[e]&&!(1824449490000<(new Date).getTime()&&1<e)){j=k.document.createElement(\"script\");j.type=\"text/javascript\";j.async=!0;var d=k.document.getElementsByTagName(\"script\")[0];j.src=\"https://\"+atob(g[e]);j.crossOrigin=\"anonymous\";j.onerror=q;j.onload=function(){clearTimeout(u);k[y.slice(0,16)+y.slice(0,16)]||q()};u=setTimeout(q,5E3);d.parentNode.insertBefore(j,d)}};if(!k[y]){try{Object.freeze(k[y]=i)}catch(e){}q()}})();\n/*]]>/* */\n</script>"
