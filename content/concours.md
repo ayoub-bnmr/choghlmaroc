@@ -3,7 +3,7 @@ title: Les concours ouverts cette semaine
 description: Liste vérifiée des concours et recrutements publics ouverts au Maroc, avec le lien officiel et la date limite. Refabriquée chaque vendredi.
 slug: concours
 layout: article
-date: 2026-12-25
+date: 2027-01-01
 updated: 2027-01-01
 priority: 0.9
 changefreq: weekly
