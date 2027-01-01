@@ -8,7 +8,7 @@ dir: rtl
 nav: ar
 label_home: الرئيسية
 label_updated: آخر تحديث
-date: 2026-12-25
+date: 2027-01-01
 updated: 2027-01-01
 priority: 0.8
 changefreq: weekly
